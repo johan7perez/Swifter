@@ -34,7 +34,7 @@ El proyecto utiliza un enfoque **Feature-Based** (Basado en Funcionalidades) e i
 
 ```
 
-## 🛠 Requisitos
+## Requisitos
 
 * iOS 16.0+ / iPadOS 16.0+
 * Xcode 15.0+
