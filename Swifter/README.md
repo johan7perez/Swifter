@@ -40,14 +40,4 @@ El proyecto utiliza un enfoque **Feature-Based** (Basado en Funcionalidades) e i
 * Xcode 15.0+
 * Swift 5.9+
 
-## Próximos Pasos (Roadmap)
-
-* [ ] Configurar el punto de entrada (`AppEntry`) y el Gestor de Estado (`AppCoordinator`).
-* [ ] Implementar el Router base para el `NavigationPath`.
-* [ ] Construir el flujo de Autenticación simulado.
-* [ ] Construir el TabView del Consumidor.
-* [ ] Construir el SplitView del Restaurante.
-
----
-
 *Proyecto creado con fines de aprendizaje y dominio de las APIs modernas de SwiftUI.*
