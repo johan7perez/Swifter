@@ -39,12 +39,7 @@ struct RootView: View {
                 ConsumerTabView()
                 
             case .restaurant:
-                // TODO: Reemplazar con RestaurantSplitView
-                VStack {
-                    Text("🏪 Dashboard del Local")
-                    Button("Cerrar Sesión") { appCoordinator.logout() }
-                        .tint(.red)
-                }
+                RestaurantSplitView()
             }
         }
         // Usamos una transición suave al cambiar de flujos principales
